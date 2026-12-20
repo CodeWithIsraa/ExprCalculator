@@ -1,0 +1,3 @@
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E rm -f CMakeFiles\ExprCalculator.dir/objects.a
+C:\Qt\Tools\mingw1510_64\bin\ar.exe qc CMakeFiles\ExprCalculator.dir/objects.a @CMakeFiles\ExprCalculator.dir\objects1.rsp
+C:\Qt\Tools\mingw1510_64\bin\g++.exe -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -Wl,--whole-archive CMakeFiles\ExprCalculator.dir/objects.a -Wl,--no-whole-archive -o ExprCalculator.exe -Wl,--out-implib,libExprCalculator.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\ExprCalculator.dir\linkLibs.rsp

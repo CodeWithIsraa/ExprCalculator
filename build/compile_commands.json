@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/Users/esraa/Downloads/ExprCalculator_final/build",
+  "command": "C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DHISTORY_DIR=\\\"C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator\\\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExprCalculator.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\ExprCalculator.dir\\ExprCalculator_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\esraa\\Downloads\\ExprCalculator_final\\build\\ExprCalculator_autogen\\mocs_compilation.cpp",
+  "file": "C:/Users/esraa/Downloads/ExprCalculator_final/build/ExprCalculator_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/ExprCalculator.dir/ExprCalculator_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/esraa/Downloads/ExprCalculator_final/build",
+  "command": "C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DHISTORY_DIR=\\\"C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator\\\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExprCalculator.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\ExprCalculator.dir\\main.cpp.obj -c C:\\Users\\esraa\\Downloads\\ExprCalculator_final\\ExprCalculator_final\\ExprCalculator\\main.cpp",
+  "file": "C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator/main.cpp",
+  "output": "CMakeFiles/ExprCalculator.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/esraa/Downloads/ExprCalculator_final/build",
+  "command": "C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DHISTORY_DIR=\\\"C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator\\\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExprCalculator.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\ExprCalculator.dir\\MainWindow.cpp.obj -c C:\\Users\\esraa\\Downloads\\ExprCalculator_final\\ExprCalculator_final\\ExprCalculator\\MainWindow.cpp",
+  "file": "C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator/MainWindow.cpp",
+  "output": "CMakeFiles/ExprCalculator.dir/MainWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/esraa/Downloads/ExprCalculator_final/build",
+  "command": "C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DHISTORY_DIR=\\\"C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator\\\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExprCalculator.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\ExprCalculator.dir\\Calculator.cpp.obj -c C:\\Users\\esraa\\Downloads\\ExprCalculator_final\\ExprCalculator_final\\ExprCalculator\\Calculator.cpp",
+  "file": "C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator/Calculator.cpp",
+  "output": "CMakeFiles/ExprCalculator.dir/Calculator.cpp.obj"
+},
+{
+  "directory": "C:/Users/esraa/Downloads/ExprCalculator_final/build",
+  "command": "C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DHISTORY_DIR=\\\"C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator\\\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExprCalculator.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\ExprCalculator.dir\\ExprTree.cpp.obj -c C:\\Users\\esraa\\Downloads\\ExprCalculator_final\\ExprCalculator_final\\ExprCalculator\\ExprTree.cpp",
+  "file": "C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator/ExprTree.cpp",
+  "output": "CMakeFiles/ExprCalculator.dir/ExprTree.cpp.obj"
+},
+{
+  "directory": "C:/Users/esraa/Downloads/ExprCalculator_final/build",
+  "command": "C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DHISTORY_DIR=\\\"C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator\\\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExprCalculator.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\ExprCalculator.dir\\HistoryFile.cpp.obj -c C:\\Users\\esraa\\Downloads\\ExprCalculator_final\\ExprCalculator_final\\ExprCalculator\\HistoryFile.cpp",
+  "file": "C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator/HistoryFile.cpp",
+  "output": "CMakeFiles/ExprCalculator.dir/HistoryFile.cpp.obj"
+},
+{
+  "directory": "C:/Users/esraa/Downloads/ExprCalculator_final/build",
+  "command": "C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DHISTORY_DIR=\\\"C:/Users/esraa/Downloads/ExprCalculator_final/ExprCalculator_final/ExprCalculator\\\" -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExprCalculator.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\ExprCalculator.dir\\ExprCalculator_autogen\\EWIEGA46WW\\qrc_resources.cpp.obj -c C:\\Users\\esraa\\Downloads\\ExprCalculator_final\\build\\ExprCalculator_autogen\\EWIEGA46WW\\qrc_resources.cpp",
+  "file": "C:/Users/esraa/Downloads/ExprCalculator_final/build/ExprCalculator_autogen/EWIEGA46WW/qrc_resources.cpp",
+  "output": "CMakeFiles/ExprCalculator.dir/ExprCalculator_autogen/EWIEGA46WW/qrc_resources.cpp.obj"
+}
+]
