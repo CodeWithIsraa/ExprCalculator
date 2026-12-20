@@ -199,5 +199,5 @@ Add a license of your choice (for example MIT) in a `LICENSE` file.
 ---
 
 <div align="center">
-Made with ❤️ and C++ · Data Structures project
+
 </div>
