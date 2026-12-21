@@ -20,9 +20,7 @@
 
 <br>
 
-<!-- 📸 Add a screenshot of the running app here, then delete this comment:
-<img src="docs/screenshot.png" alt="Expression Calculator" width="900">
--->
+<img src="docs/screenshot.jpg" alt="Expression Calculator" width="900">
 
 </div>
 
@@ -263,4 +261,3 @@ sample_history/            # example history.bin / history.txt
 - [ ] Export the expression tree as an image
 - [ ] Light theme toggle
 - [ ] Unit tests for `Calculator` and `HistoryFile`
-
