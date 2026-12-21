@@ -1,6 +1,6 @@
+<div align="center">
 
-
-#                                                             🧮 Expression Calculator
+# 🧮 Expression Calculator
 
 ### Type it in **Infix**, **Postfix** or **Prefix**.<br>See all three notations, the answer, and the expression tree — instantly.
 
@@ -21,8 +21,6 @@
 <br>
 
 <img width="1200" height="820" alt="PIC GUI" src="https://github.com/user-attachments/assets/da270817-64d5-482e-8b64-dd40f36e77c1" />
-<div align="center">
-
 </div>
 
 ---
