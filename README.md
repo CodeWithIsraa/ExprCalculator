@@ -1,4 +1,4 @@
-<div align="center">
+
 
 # 🧮 Expression Calculator
 
@@ -20,7 +20,8 @@
 
 <br>
 
-<img src="PIC_GUI.jpg" alt="Expression Calculator" width="900">
+<img width="1200" height="820" alt="PIC GUI" src="https://github.com/user-attachments/assets/da270817-64d5-482e-8b64-dd40f36e77c1" />
+<div align="center">
 
 </div>
 
