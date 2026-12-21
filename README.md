@@ -20,7 +20,7 @@
 
 <br>
 
-<img src="docs/screenshot.jpg" alt="Expression Calculator" width="900">
+<img src="PIC_GUI.jpg" alt="Expression Calculator" width="900">
 
 </div>
 
